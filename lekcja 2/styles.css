@@ -1,0 +1,70 @@
+body {
+    color:red;
+}
+
+#naglowek {    background-color: darkblue;   /* ciemnogranatowe tło */
+    color: #ffffff;              /* biały tekst */
+    text-align: center;          /* wyśrodkowanie */
+    padding: 30px;               /* wewnętrzny odstęp */
+    font-family: 'Arial', sans-serif;  /* czcionka */
+    letter-spacing: 2px;         /* odstęp między literami */
+}
+#naglowek h1{ background-color: rgb(139, 102, 0);   /* ciemnogranatowe tło */
+    color: #ffffff;              /* biały tekst */
+    text-align: center;          /* wyśrodkowanie */
+    padding: 30px;               /* wewnętrzny odstęp */
+    font-family: 'Arial', Comic Sans MS;  /* czcionka */
+    letter-spacing: 2px;         /* odstęp między literami */}
+#naglowek p{ background-color: rgb(0, 139, 23);   /* ciemnogranatowe tło */
+    color: #ffffff;              /* biały tekst */
+    text-align: center;          /* wyśrodkowanie */
+    padding: 30px;               /* wewnętrzny odstęp */
+    font-family: 'Arial', Comic Sans MS;  /* czcionka */
+    letter-spacing: 2px;         /* odstęp między literami */}
+    #baner {background-image: url('https://fastly.picsum.photos/id/142/1200/300.jpg?hmac=9d7MsIr5gGZH4YdI6SGhjLrpcuaiRpmKbY2EkI5nUGQ');
+      background-size: cover;       /* obraz pokrywa cały div */
+    background-position: center;  /* wyśrodkowanie obrazu */
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+    text-shadow: 2px 2px 4px #000000;  /* cień tekstu */
+}
+#tresc{widht: 100%;
+ background-color: aquamarine;}
+ .wpis {
+    width: 80%;                   /* 80% szerokości rodzica */
+    margin: 15px auto;            /* auto = wyśrodkowanie */
+    background-color: #ffffff;
+    border-radius: 8px;           /* zaokrąglone rogi */
+    padding: 15px 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);  /* delikatny cień */
+    font-family: 'Helvetica', Arial, sans-serif;
+}
+.wpis .autor {
+    font-weight: bold;
+    font-size: 16px;
+    color: #1a1a2e;
+    margin-bottom: 2px;
+}
+
+.wpis .data {
+    font-size: 12px;
+    color: #7f8c8d;
+    margin-bottom: 10px;
+}
+
+.wpis .tekst {
+    font-size: 15px;
+    color: #2c3e50;
+    line-height: 1.6;             /* komfortowa wysokość linii */
+    margin-bottom: 12px;
+}
+
+.wpis .reakcje {
+    border-top: 1px solid #e0e0e0;
+    padding-top: 10px;
+    color: #3498db;
+    font-size: 14px;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
